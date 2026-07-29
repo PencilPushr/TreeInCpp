@@ -1,0 +1,8 @@
+BasedOnStyle: LLVM
+
+SpacesInParens: Custom
+SpacesInParensOptions:
+  InEmptyParentheses: false
+  Other: true
+
+SpacesInSquareBrackets: true
